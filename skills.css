@@ -1,0 +1,648 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #888888;
+    min-height: 100vh;
+    line-height: 1.5;
+    mix-blend-mode: transparent;
+    border: none;
+    background-color: #181818;
+
+
+}
+#hero{
+    position: relative;
+}
+#hero video{
+    height: 100vh;
+    width: 100%;
+    background-position: absolute;
+    z-index: 0;
+    object-fit: cover;
+    filter: brightness(40%);
+    background-size: cover;
+   
+}
+
+
+.image-gradient{
+    position: absolute;
+    top: 0;
+    right: 0;
+    opacity: 0.5;
+    z-index: -1;
+}
+.layer-blur{
+    height: 0;
+    width: 30rem;
+    position: absolute;
+    top: 20%;
+    right: 0;
+    box-shadow: 0 0 700px 15px white;
+    rotate: -30deg;
+    z-index: -1;
+}
+.container{
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: absolute;
+    overflow: auto;
+    height: 100vh;
+    z-index: 20;
+    top: 0;
+    left: 0;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5rem;
+    z-index: 999;
+}
+header h1{
+    margin: 0;
+    font-size: 3rem;
+    font-weight: 300;
+}
+nav{
+    display: flex;
+    align-items: center;
+    margin-left: -6%;
+    gap: 4rem;
+    
+}
+nav a{
+    font-size: 1rem;
+    letter-spacing: 0.1rem;
+    transition: color 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+    animation: anime 2s ease forwards;
+}
+@keyframes anime{
+    from{
+        opacity: 0;
+        transform: translate(-50%, -40px);
+    }
+    to{
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+nav a:hover{
+    color: #000000;
+
+}
+.image-ooooo{
+    margin-top: 1rem;
+    margin-left: -2rem;
+    width: 120px;
+    height: 115px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.buttons {
+    display: flex;
+    gap: 1rem;
+    padding-bottom: 40px;
+}
+.btn-get-started{
+    text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 1.0rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-started:hover{
+    background-color: #ffffff;
+}
+
+.btn-get-home{
+    text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-home:hover{
+    background-color: #ffffff;
+    
+}
+.btn-get-about{
+     text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-about:hover{
+    background-color: #ffffff;
+}
+.btn-get-skills{
+      text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-skills:hover{
+       background-color: #ffffff;
+}
+.btn-get-hobby{
+     text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-hobby:hover{
+      background-color: #ffffff;
+}
+.btn-get-dreams{
+     text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-dreams:hover{
+       background-color: #ffffff;
+}
+.btn-get-music{
+      text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-music:hover{
+       background-color: #ffffff;
+}
+
+/*=============== VARIABLES CSS ===============*/
+:root {
+  /*========== Colors ==========*/
+  /*Color mode HSL(hue, saturation, lightness)*/
+  --first-color: hsl(82, 60%, 28%);
+  --title-color: hsl(0, 0%, 15%);
+  --text-color: hsl(0, 0%, 35%);
+  --body-color: hsl(0, 0%, 95%);
+  --container-color: hsl(0, 0%, 100%);
+
+  /*========== Font and typography ==========*/
+  /*.5rem = 8px | 1rem = 16px ...*/
+  --body-font: "Poppins", sans-serif;
+  --h2-font-size: 1.25rem;
+  --small-font-size: .813rem;
+}
+
+/*========== Responsive typography ==========*/
+@media screen and (min-width: 1120px) {
+  :root {
+    --h2-font-size: 1.5rem;
+    --small-font-size: .875rem;
+  }
+}
+
+/*=============== BASE ===============*/
+
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/*=============== CARD ===============*/
+.card-good {
+  display: grid;
+  place-items: center;
+  margin-inline: 1.5rem;
+  padding-block: 5rem;
+  max-width: 1700px;
+}
+
+.card {
+  display: grid;
+  row-gap: 3.5rem;
+}
+
+.card-article {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 500px;
+  height: 400px;
+  border-radius: 1rem;
+}
+
+.card-data {
+  width: 430px;
+  background-color: var(--container-color);
+  padding: 1.5rem 2rem;
+  box-shadow: 0 8px 24px hsla(0, 0%, 0%, .15);
+  border-radius: 1rem;
+  position: absolute;
+  bottom: -9rem;
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  opacity: 0;
+  transition: opacity 1s 1s;
+}
+
+.card-description {
+  display: block;
+  font-size: var(--small-font-size);
+  margin-bottom: .25rem;
+}
+
+.card-title {
+  font-size: var(--h2-font-size);
+  font-weight: 500;
+  color: var(--title-color);
+  margin-bottom: .75rem;
+}
+
+.card-button {
+  text-decoration: none;
+  font-size: var(--small-font-size);
+  font-weight: 200;
+  color: var(--first-color);
+}
+
+.card-button:hover {
+  text-decoration: underline;
+}
+
+/* Naming animations in hover */
+.card-article:hover .card-data {
+  animation: show-data 1s forwards;
+  opacity: 1;
+  transition: opacity .3s;
+}
+
+.card-article:hover {
+  animation: remove-overflow 2s forwards;
+}
+
+.card-article:not(:hover) {
+  animation: show-overflow 2s forwards;
+}
+
+.card-article:not(:hover) .card-data {
+  animation: remove-data 1s forwards;
+}
+
+/* Card animation */
+@keyframes show-data {
+  50% {
+    transform: translateY(-10rem);
+  }
+  100% {
+    transform: translateY(-7rem);
+  }
+}
+
+@keyframes remove-overflow {
+  to {
+    overflow: initial;
+  }
+}
+
+@keyframes remove-data {
+  0% {
+    transform: translateY(-7rem);
+  }
+  50% {
+    transform: translateY(-10rem);
+  }
+  100% {
+    transform: translateY(.5rem);
+  }
+}
+
+@keyframes show-overflow {
+  0% {
+    overflow: initial;
+    pointer-events: none;
+  }
+  50% {
+    overflow: hidden;
+  }
+}
+
+/*=============== BREAKPOINTS ===============*/
+/* For small devices */
+@media screen and (max-width: 340px) {
+  .card-good {
+    margin-inline: 1rem;
+  }
+
+  .card-data {
+    width: 250px;
+    padding: 1rem;
+  }
+}
+
+/* For medium devices */
+@media screen and (min-width: 768px) {
+  .card {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 1.5rem;
+  }
+}
+
+/* For large devices */
+@media screen and (min-width: 1790px){
+  .card-good {
+    height: 70vh;
+  }
+
+  .card {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .card-image {
+    width: 800px;
+    height: 450px;
+  }
+  .card-data {
+    width: 500px;
+    padding-inline: 4.5rem;
+  }
+  .judul{
+    margin-left: 16.5%;
+    
+  }
+  .keterangan{
+    text-align: center;
+  }
+  .pa-yogyakarta{
+    text-align: center;
+   
+  }
+}
+.judul{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 5px;
+    margin-right: 4rem;
+    font-size: 1.5rem;
+    margin-bottom: 15rem;
+    margin-top: 5rem;
+}
+.container-one{
+     display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-left: 2rem;
+    font-size: 2rem;
+}
+.container-two{
+   display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-left: 2rem;
+    font-size: 2rem;
+}
+.container-tree{
+   display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-left: 2rem;
+    font-size: 2rem;
+}
+.container-for{
+   display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-left: 2rem;
+    font-size: 2rem;
+}
+.container-five{
+     display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-left: 2rem;
+    font-size: 2rem;
+}
+.M{
+   font-family:'georgia garamond',serif ;
+   color: #ffffff;
+}
+.M:hover{
+  color: cadetblue;
+}
+.Y{
+   font-family:'brush script mt', cursive ;
+    color: #ffffff;
+}
+.Y:hover{
+  color: rgb(102, 151, 108);
+}
+.T{
+  font-family:'courier new', monospace ;
+   color: #ffffff;
+}
+.T:hover{
+  color: rgb(95, 141, 160);
+}
+.W{
+  font-family:'times new roman',serif ;
+   color: #ffffff;
+}
+.W:hover{
+  color: rgb(100, 95, 160);
+}
+.O{
+   font-family:'copperlate', fantasy ;
+    color: #ffffff;
+}
+.O:hover{
+  color: rgb(160, 146, 95);
+}
+.F{
+   font-family:'lucida handwriting', cursive ;
+    color: #ffffff;
+}
+.F:hover{
+  color: rgb(154, 95, 160);
+}
+.A{
+   font-family:'arial', sans-serif ;
+    color: #ffffff;
+}
+.A:hover{
+  color: rgb(160, 95, 118);
+}
+.V{
+   font-family:'paypyrus',fantasy ;
+    color: #ffffff;
+}
+.V:hover{
+  color: rgb(99, 160, 95);
+}
+.O2{
+   font-family:'monaco',monospace ;
+    color: #ffffff;
+}
+.O2:hover{
+  color: rgb(72, 96, 96);
+}
+.R{
+   font-family:'vardana',sans-serif ;
+    color: #ffffff;
+}
+.R:hover{
+  color: rgb(95, 140, 160);
+}
+.I{
+   font-family:'brush script mt',cursive ;
+    color: #ffffff;
+}
+.I:hover{
+  color: rgb(160, 106, 95);
+}
+.T2{
+   font-family:'copperplate', fantasy ;
+    color: #ffffff;
+}
+.T2:hover{
+  color: rgb(112, 83, 156);
+}
+.E{
+   font-family:'georgia garamond', serif ;
+    color: #ffffff;
+}
+.E:hover{
+  color: rgb(95, 160, 111);
+}
+.C{
+    font-family:'helvetica',sans-serif ;
+     color: #ffffff;
+}
+.C:hover{
+  color: rgb(157, 95, 160);
+}
+.I2{
+   font-family:'courier new' monospace ;
+    color: #ffffff;
+}
+.I2:hover{
+  color: rgb(118, 160, 95);
+}
+.T3{
+   font-family:'lucida handwriting', cursive ;
+    color: #ffffff;
+}
+.T3:hover{
+  color: rgb(160, 95, 110);
+}
+.I3{
+   font-family:'verdana', sans-serif ;
+    color: #ffffff;
+}
+.I3:hover{
+  color: rgb(160, 145, 95);
+}
+.E2{
+   font-family:'arial', sans-serif ;
+    color: #ffffff;
+}
+.E2:hover{
+  color: rgb(95, 95, 160);
+}
+.S{
+   font-family: 'times new roman', serif;
+    color: #ffffff;
+}
+.S:hover{
+  color: rgb(108, 208, 158);
+}
+.A2{
+   font-family:'lucida handwriting', cursive ;
+    color: #ffffff;
+}
+.A2:hover{
+  color: rgb(160, 130, 95);
+}
+.R2{
+   font-family:'courier new', monospace ;
+    color: #ffffff;
+}
+.R2:hover{
+  color: rgb(122, 95, 160);
+}
+.E3{
+   font-family:'lucida', monospace ;
+    color: #ffffff;
+}
+.E3:hover{
+  color: rgb(164, 127, 188);
+}
+.container-h2{
+   text-align: center;
+   margin-left: 3rem;
+   font-size: 2rem;
+   font-family: 'lucida handwriting', cursive;
+}
+.pa-yogyakarta{
+  text-align: center;
+  max-width: 65rem;
+   margin-left: auto;
+   margin-right: auto;
+   padding: auto;
+}
+.container-surabaya{
+    text-align: center;
+   margin-left: 3rem;
+   font-size: 2rem;
+   font-family: 'lucida handwriting', cursive;
+}
+.pa-surabaya{
+   display: flex;
+   text-align: center;
+   max-width: 65rem;
+   margin-left: auto;
+   margin-right: auto;
+   padding: auto;
+}
+.keterangan{
+  
+  text-align: center;
+  margin-bottom: 20rem ;
+  margin-top: -16rem;
+  font-family: 'courier new', cursive;
+  font-size: 0.8rem;
+}

@@ -1,0 +1,339 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #888888;
+    min-height: 100vh;
+    line-height: 1.5;
+    mix-blend-mode: transparent;
+    border: none;
+    background-color: #181818;
+
+
+}
+#hero{
+    position: relative;
+}
+#hero video{
+    height: 100vh;
+    width: 100%;
+    background-position: absolute;
+    z-index: 0;
+    object-fit: cover;
+    filter: brightness(40%);
+    background-size: cover;
+   
+}
+
+.image-gradient{
+    position: absolute;
+    top: 0;
+    right: 0;
+    opacity: 0.5;
+    z-index: -1;
+}
+.layer-blur{
+    height: 0;
+    width: 30rem;
+    position: absolute;
+    top: 20%;
+    right: 0;
+    box-shadow: 0 0 700px 15px white;
+    rotate: -30deg;
+    z-index: -1;
+}
+.container{
+    width: 100%;
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    position: absolute;
+    overflow: auto;
+    height: 100vh;
+    z-index: 20;
+    top: 0;
+    left: 0;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5rem;
+    z-index: 999;
+}
+header h1{
+    margin: 0;
+    font-size: 3rem;
+    font-weight: 300;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    margin-left: -5%;
+   
+}
+nav a{
+    font-size: 1rem;
+    letter-spacing: 0.1rem;
+    transition: color 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+    animation: anime 2s ease forwards;
+}
+@keyframes anime{
+    from{
+        opacity: 0;
+        transform: translate(-50%, -40px);
+    }
+    to{
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+nav a:hover{
+    color: #000000;
+
+}
+
+.content{
+    max-width: 56rem;
+    margin-left: 10%;
+    z-index: 999;
+
+}
+
+.image-ooooo{
+    margin-top: 1rem;
+    margin-left: -2rem;
+    width: 120px;
+    height: 115px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+@keyframes animationGradient{
+    to{
+        background-position: 200%;
+    }
+}
+
+.content h1{
+    font-size: 1.6rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    margin: 4rem 0;
+    line-height: 1.2;
+    text-shadow: 0 0 10px rgba(128, 128, 128, 0.418);
+}
+.content h1:hover{
+    color: #d2d1d1;
+}
+.description{
+    text-align: center;
+    font-size: 0.9rem;
+    letter-spacing: 0.01rem;
+    max-width: 67rem;
+    color: rgb(251, 251, 251);
+    margin-top: -35px;
+   margin-left: auto;
+   margin-right: auto;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.btn-get-home{
+    text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-home:hover{
+    background-color: #ffffff;
+}
+.btn-get-about{
+     text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-about:hover{
+    background-color: #ffffff;
+}
+.btn-get-skills{
+      text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-skills:hover{
+       background-color: #ffffff;
+}
+.btn-get-hobby{
+     text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-hobby:hover{
+      background-color: #ffffff;
+}
+.btn-get-dreams{
+     text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-dreams:hover{
+       background-color: #ffffff;
+}
+.btn-get-music{
+      text-decoration: none;
+    border: 1px solid #ffffff;
+    padding: 0.7rem 1.2rem;
+    border-radius: 40px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    transition: background-color 0.2s ease;
+}
+.btn-get-music:hover{
+       background-color: #ffffff;
+}
+.judul-home{
+    display: flex;
+    font-size: 4rem;
+    margin-top: -2rem;
+    gap: 50px;
+    justify-content: center;
+}
+.judul-hello{
+    display: flex;
+    font-size: 4rem;
+    margin-top: 6rem;
+    gap: 4px;
+}
+.judul-world{
+   display: flex;
+    font-size: 4rem;
+    margin-top: 6rem;
+    gap: 4px;
+}
+.H{
+    font-family:'brush script mt' , cursive;
+    color: #ffffff;
+}
+.H:hover{
+    color: rgb(42, 106, 165);
+}
+.E{
+     font-family:'courier new', monospace;
+     color: #ffffff;
+}
+.E:hover{
+    color: brown;
+}
+.L{
+      font-family:'papyrus', fantasy ;
+      color: #ffffff;
+}
+.L:hover{
+    color: rgb(104, 165, 42);
+}
+.L2{
+    font-family:'times new roman', serif;
+    color: #d2d1d1;
+}
+.L2:hover{
+    color: rgb(42, 165, 130);
+}
+.O{
+    font-family:'courier new', monospace ;
+    color: #ffffff;
+}
+.O:hover{
+    color: rgb(42, 95, 165);
+}
+.W{
+ font-family:'lucida handwriting', cursive ;
+ color: #ffffff;
+}
+.W:hover{
+    color: rgb(44, 42, 165);
+}
+.O2{
+ font-family:'courier new', cursive ;
+ color: #ffffff;
+}
+.O2:hover{
+    color: rgb(116, 42, 165);
+}
+.R{
+ font-family:'georgia garamond', serif ;
+ color: azure;
+}
+.R:hover{
+    color: rgb(144, 42, 165);
+}
+.L3{
+   font-family: 'arial', sans-serif;
+   color: #ffffff;
+}
+.L3:hover{
+    color: rgb(165, 42, 118);
+}
+.D{
+    font-family:'papyrus', fantasy ;
+    color: #ffffff;
+}
+.D:hover{
+    color: rgb(165, 42, 52);
+}
+.g{
+    
+    text-align: center;
+    margin-top: 10rem;
+    font-size: 2rem;
+    
+    font-family: 'lucida handwriting', cursive;
+    color: #ffffff;
+}
+.love{
+    text-align: center;
+    max-width: 67rem;
+    color: #ffffff;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1.1rem;
+    margin-bottom: 4rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+@media screen and (min-width: 1790px){
+    .judul-home{
+        margin-left: 3%;
+    }
+
+}
